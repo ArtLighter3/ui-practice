@@ -25,7 +25,7 @@ XPath: //*[name()="svg" and @class="ESTs9d"]
 --- Элемент 5: Ссылка «Настройки» в футере (или в верхней части, если доступна) ---
 
 CSS: div.JQmN7b
-XPath: //div[contains(@class, 'JQmN7b')]
+XPath: //div[contains(text(), 'Настройки') or contains(text(), 'Settings')]
 
 --- Элемент 6: Ссылка «русский» (после "Google offered in: ") под поисковой строкой ---
 
