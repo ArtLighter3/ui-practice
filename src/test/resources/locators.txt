@@ -27,10 +27,10 @@ XPath: //*[name()="svg" and @class="ESTs9d"]
 CSS: div.JQmN7b
 XPath: //div[contains(text(), 'Настройки') or contains(text(), 'Settings')]
 
---- Элемент 6: Ссылка «русский» (после "Google offered in: ") под поисковой строкой ---
+--- Элемент 6: Ссылка «Условия» в футере ---
 
-CSS: div#SIvCob a
-XPath: //div[@id="SIvCob"]//a
+CSS: div.rWLVme a:nth-child(2)
+XPath: //a[contains(@class, 'eQtdDf') and (contains(text(), 'Условия') or contains(text(), 'Terms'))]
 
 --- Элемент 7: Ссылка «О нас» в футере ---
 
