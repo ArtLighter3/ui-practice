@@ -1,0 +1,49 @@
+--- Элемент 1: Поле поиска (input, name='q') ---
+
+id: ti6dpd
+name: q
+CSS: textarea#ti6dpd
+XPath: //textarea[@id="ti6dpd"]
+
+--- Элемент 2: Кнопка «Поиск в Google» (кнопка с текстом «Поиск в Google» или с атрибутом name='btnK') ---
+
+name: btnK
+CSS: div.FPdoLc input.gNO89b
+XPath: //div[contains(@class, "FPdoLc")]//input[@class="gNO89b"]
+
+--- Элемент 3: Кнопка «Мне повезёт» (кнопка с текстом «Мне повезёт» или I'm Feeling Lucky) ---
+
+name: btnI
+CSS: div.FPdoLc input.RNmpXc
+XPath: //div[contains(@class, "FPdoLc")]//input[@class="RNmpXc"]
+
+--- Элемент 4: Логотип Google (изображение с атрибутом alt='Google') ---
+
+CSS: svg.ESTs9d
+XPath: //*[name()="svg" and @class="ESTs9d"]
+
+--- Элемент 5: Ссылка «Настройки» в футере (или в верхней части, если доступна) ---
+
+CSS: div.JQmN7b
+XPath: //div[contains(text(), 'Настройки') or contains(text(), 'Settings')]
+
+--- Элемент 6: Ссылка «Условия» в футере ---
+
+CSS: div.rWLVme a:nth-child(2)
+XPath: //a[contains(@class, 'eQtdDf') and (contains(text(), 'Условия') or contains(text(), 'Terms'))]
+
+--- Элемент 7: Ссылка «О нас» в футере ---
+
+CSS: div.osh6F a.eQtdDf:first-child
+XPath: //div[contains(@class, "osh6F")]//a[1]
+
+--- Элемент 8: Ссылка «Реклама» в футере ---
+
+CSS: div.osh6F a.eQtdDf:nth-child(2)
+XPath: //div[contains(@class, "osh6F")]//a[2]
+
+--- Элемент 9: Блок результатов поиска (контейнер с id='search' или 'rcnt') – для теста поиска ---
+
+id: search
+CSS: div#search
+XPath: //div[@id="search"]
