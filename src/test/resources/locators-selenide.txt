@@ -1,0 +1,46 @@
+--- Элемент 1: Поле поиска (input, name='q') ---
+
+$("textarea#ti6dpd")
+$(byName("q"))
+
+--- Элемент 2: Кнопка «Поиск в Google» (кнопка с текстом «Поиск в Google» или с атрибутом name='btnK') ---
+
+$("div.FPdoLc input.gNO89b")
+$("div.FPdoLc").$("input.gNO89b")
+$("//div[contains(@class, "FPdoLc")]//input[@class="gNO89b"]")
+
+--- Элемент 3: Кнопка «Мне повезёт» (кнопка с текстом «Мне повезёт» или I'm Feeling Lucky) ---
+
+$("div.FPdoLc input.RNmpXc")
+$("div.FPdoLc").$("input.RNmpXc")
+$("//div[contains(@class, "FPdoLc")]//input[@class="RNmpXc"]")
+
+--- Элемент 4: Логотип Google (изображение с атрибутом alt='Google') ---
+
+$("svg.ESTs9d")
+
+--- Элемент 5: Ссылка «Настройки» в футере (или в верхней части, если доступна) ---
+
+$("div.JQmN7b")
+$(byText("Настройки"))
+$("//div[contains(text(), 'Настройки') or contains(text(), 'Settings')]")
+
+--- Элемент 6: Ссылка «Условия» в футере ---
+
+$("div.rWLVme a:nth-child(2)")
+$$("div.rWLVme a").get(1)
+$("//a[contains(@class, 'eQtdDf') and (contains(text(), 'Условия') or contains(text(), 'Terms'))]")
+
+--- Элемент 7: Ссылка «О нас» в футере ---
+
+$$("div.osh6F a.eQtdDf").get(0);
+
+--- Элемент 8: Ссылка «Реклама» в футере ---
+
+$$("div.osh6F a.eQtdDf").get(1);
+
+--- Элемент 9: Блок результатов поиска (контейнер с id='search' или 'rcnt') – для теста поиска ---
+
+$(byId("search"))
+$("div#search")
+$("//div[@id="search"]")
